@@ -1,0 +1,13 @@
+body{
+    font-family: Arial;
+    padding:40px;
+}
+
+input,select{
+    width:300px;
+    padding:10px;
+}
+
+button{
+    padding:10px 25px;
+}
